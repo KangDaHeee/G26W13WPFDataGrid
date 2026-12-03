@@ -11,5 +11,9 @@
   <ItemGroup>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
   </ItemGroup>
+	
+  <ItemGroup>
+    	<Resource Include="Images/*" />
+  </ItemGroup>
 
 </Project>
